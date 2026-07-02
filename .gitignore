@@ -1,0 +1,25 @@
+# Python
+__pycache__/
+*.py[cod]
+*.egg-info/
+dist/
+.venv/
+
+# IDE
+.idea/
+.vscode/
+
+# Benchmark outputs
+benchmark_results/
+driving_log.csv
+
+# Trained models (large files, optional to track)
+# models/trained/*.pt
+# models/trained/*.pkl
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Claude
+.claude/

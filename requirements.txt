@@ -1,0 +1,8 @@
+# 核心依赖
+cantools>=39.0
+numpy>=1.24
+pyyaml>=6.0
+loguru>=0.7
+
+# 可选: 高性能事件循环 (Windows 不适用)
+# uvloop>=0.19; platform_system != "Windows"

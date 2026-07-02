@@ -1,0 +1,32 @@
+# 远程驾驶网关配置
+
+# UDP 端口
+dtu:
+  port: 9999
+  bind: "0.0.0.0"
+
+simulink:
+  port: 8888
+  bind: "0.0.0.0"
+
+# DBC 文件路径
+dbc_path: "/home/yuanchengtest/connect_final20250115.dbc"
+
+# 目标 CAN 消息名
+can_messages:
+  acceleration: "Jiasudu"
+  angle: "Zitaijiao"
+  ang_rate: "AngRate"
+  speed: "Sudu"
+
+# 状态预测配置
+predictor:
+  enabled: true
+  model: "EKF"            # 模型名: NoPrediction | ConstantVelocity | EKF | MLP | LSTM
+  wheelbase: 2.7          # 车辆轴距 (米) — EKF 专用
+
+# 日志
+logging:
+  level: "INFO"
+  csv_enabled: true
+  csv_path: "driving_log.csv"
